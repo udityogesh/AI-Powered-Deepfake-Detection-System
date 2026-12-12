@@ -397,4 +397,3 @@ This project was developed collaboratively as a college mini project.
 | Name | Contribution |
 |---|---|
 | Yogeshwar Sharma| Project development and implementation |
-| Shreya Shivanand Itagi | Project development and implementation |
