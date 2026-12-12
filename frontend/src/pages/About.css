@@ -1,0 +1,84 @@
+/* ============================================================
+   About Page Styles — VeriFrame Light Professional Enterprise
+   ============================================================ */
+
+.about-page {
+  background: var(--bg-secondary);
+}
+
+.about-section {
+  margin-bottom: 2.5rem;
+}
+
+.mission-card {
+  padding: 2.25rem;
+  background: #ffffff;
+  border-left: 4px solid var(--accent);
+}
+
+.mission-content h2 {
+  font-size: 1.45rem;
+  color: var(--primary);
+}
+
+/* Pillars */
+.pillar-card {
+  padding: 1.75rem;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pillar-icon {
+  font-size: 2rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: var(--bg-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.pillar-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.2rem;
+}
+
+.pillar-sub {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.pillar-card p {
+  font-size: 0.885rem;
+}
+
+/* Capability Item Card */
+.capability-item-card {
+  padding: 1.5rem;
+  background: #ffffff;
+}
+
+.capability-item-card h4 {
+  font-size: 1.05rem;
+  color: var(--primary);
+}
+
+/* CTA */
+.about-cta {
+  padding: 2rem 2.25rem;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,72 @@
+# ============================================================
+# Robust Deepfake Detection - .gitignore
+# ============================================================
+
+# ---------- Virtual Environment ----------
+venv/
+env/
+.venv/
+.env/
+.env
+
+# ---------- Python Cache ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ---------- Distribution / Packaging ----------
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ---------- Large Datasets ----------
+data/raw/*
+data/processed/*
+data/processed_expanded/*
+data/splits/*
+!data/README.md
+data/cache/
+data/quarantine_cartoon_dataset/
+data/**/*.jpg
+data/**/*.png
+data/**/*.npz
+
+# ---------- Model Checkpoints ----------
+models/checkpoints/*
+models/baseline_v1/*.png
+*.pth
+*.pt
+*.onnx
+*.h5
+*.npz
+
+# ---------- Temporary Files ----------
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+
+# ---------- IDE / Editor ----------
+.vscode/
+.idea/
+*.code-workspace
+
+# ---------- Jupyter Notebooks Checkpoints ----------
+.ipynb_checkpoints/
+
+# ---------- OS Files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Streamlit ----------
+.streamlit/
+
+# ---------- Misc ----------
+*.zip
+*.tar.gz
+*.rar
